@@ -1,0 +1,30 @@
+# Database
+*.db
+*.db.progress.json
+
+# Cookies
+cookies.json
+
+# CSV exports
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS
+Thumbs.db
+.DS_Store
